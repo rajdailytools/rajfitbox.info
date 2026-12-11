@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RajFitBox.info — Learn Fitness Tools. Track Your Progress.</title>
+    <meta
+      name="description"
+      content="Learn how to use fitness calculators and workout tools with simple, practical and easy-to-follow step-by-step tutorials on RajFitBox.info by RajToolBox Network."
+    />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://rajfitbox.info/" />
+    <meta property="og:site_name" content="RajFitBox.info" />
+    <meta property="og:title" content="RajFitBox.info — Learn Fitness Tools. Track Your Progress." />
+    <meta
+      property="og:description"
+      content="Learn how to use fitness calculators and workout tools with simple, practical and easy-to-follow step-by-step tutorials on RajFitBox.info."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://rajfitbox.info/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="RajFitBox.info — Learn Fitness Tools. Track Your Progress." />
+    <meta
+      name="twitter:description"
+      content="Learn how to use fitness calculators and workout tools with simple, practical and easy-to-follow step-by-step tutorials on RajFitBox.info."
+    />
+    <meta name="theme-color" content="#15803D" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..600&family=IBM+Plex+Mono:wght@400;500&family=Outfit:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem('rajfitbox-theme');
+          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (stored === 'dark' || (!stored && prefersDark)) {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[#F4FAF6] text-[#1F2937] dark:bg-[#101A16] dark:text-[#ECF5F0] antialiased selection:bg-[#A7F3D0] selection:text-[#101A16]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

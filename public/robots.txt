@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /draft/
+Disallow: /private/
+Disallow: /search
+
+Sitemap: https://rajfitbox.info/sitemap.xml

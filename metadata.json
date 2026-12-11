@@ -1,0 +1,6 @@
+{
+  "name": "RajFitBox.info",
+  "description": "Educational fitness tool tutorials, calculator walkthroughs, and step-by-step guides by RajToolBox Network. Learn Fitness Tools. Track Your Progress.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
